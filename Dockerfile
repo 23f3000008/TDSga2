@@ -8,7 +8,7 @@ RUN apt-get update && \
 WORKDIR /app
 
 # Install Python dependencies
-COPY requirement.txt .
+COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 # Copy all application code
